@@ -1,0 +1,28 @@
+{
+  "name": "المدرج",
+  "tagline": "كرة القدم كما تحبها: أخبار، تحليلات، انتقالات",
+  "description": "المدرج موقع رياضي عربي يغطي أخبار كرة القدم العالمية والعربية، دوري أبطال أوروبا، سوق الانتقالات، والتحليلات التكتيكية بلغة قريبة من المشجع.",
+  "about": "نغطي الدوريات الأوروبية الكبرى ودوري الأبطال والكرة العربية وسوق الانتقالات، ونقدّم تحليلات تساعد المشجع على فهم ما يجري داخل الملعب وخارجه.",
+  "audience": "عشاق كرة القدم في العالم العربي، من متابعي الدوريات الأوروبية والكرة العربية",
+  "lang": "ar",
+  "dir": "rtl",
+  "locale": "ar-u-nu-latn",
+  "timeZone": "Asia/Amman",
+  "url": "",
+  "theme": "sports",
+  "mark": "pitch",
+  "colors": { "themeColor": "#0b0f14", "markBg": "#12d17a", "markFg": "#0b0f14" },
+  "fonts": "https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap",
+  "contactEmail": "editor@example.com",
+  "defaultAuthor": "القسم الرياضي",
+  "perPage": 12,
+  "googleVerification": "",
+  "social": { "x": "", "facebook": "", "instagram": "", "telegram": "", "youtube": "" },
+  "categories": [
+    { "slug": "world-football", "name": "كرة عالمية", "description": "أخبار الدوري الإسباني والإنجليزي والإيطالي والألماني وأكبر المواجهات العالمية.", "colors": ["#062a1a", "#0b8f52", "#d6ffe9"] },
+    { "slug": "champions-league", "name": "دوري الأبطال", "description": "كل ما يخص دوري أبطال أوروبا: النتائج والقرعة والنظام والتحليلات.", "colors": ["#071a3d", "#1b3f99", "#dfe7ff"] },
+    { "slug": "arab-football", "name": "كرة عربية", "description": "أخبار المنتخبات والدوريات والأندية العربية.", "colors": ["#3a0d0d", "#a3262a", "#ffe0e0"] },
+    { "slug": "transfers", "name": "انتقالات", "description": "سوق الانتقالات والصفقات والعقود والشروط الجزائية.", "colors": ["#1d1a05", "#8a7a10", "#fff7c2"] },
+    { "slug": "analysis", "name": "تحليلات", "description": "قراءات تكتيكية وإحصائية تشرح ما وراء النتيجة.", "colors": ["#101418", "#3b4a57", "#e3eef7"] }
+  ]
+}

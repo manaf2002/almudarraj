@@ -1,0 +1,74 @@
+/* المدرج – Sports theme: night header + pitch green, Cairo */
+:root {
+  --bg: #eef1f0;
+  --surface: #ffffff;
+  --text: #0d1216;
+  --muted: #5c6670;
+  --border: #dde3e1;
+  --brand: #0b0f14;
+  --brand-ink: #ffffff;
+  --accent: #00813f;
+  --accent-ink: #ffffff;
+  --neon: #12d17a;
+  --header-bg: #0b0f14;
+  --header-text: #ffffff;
+  --nav-bg: #121922;
+  --nav-text: #e7ecef;
+  --topbar-bg: #05080b;
+  --topbar-text: #8f9aa5;
+  --footer-bg: #05080b;
+  --footer-text: #9aa5af;
+  --font-body: "Cairo", system-ui, sans-serif;
+  --font-head: "Cairo", system-ui, sans-serif;
+  --radius: 12px;
+}
+body { line-height: 1.8; }
+.site-header .header-search { background: #18212c; border-color: #233040; }
+.site-header .header-search input { color: #fff; }
+.site-header .header-search input::placeholder { color: #7f8b97; }
+.site-header .header-search button { color: #9aa6b2; }
+.brand-name { font-weight: 900; font-size: 30px; }
+.brand-tag { color: var(--neon); opacity: 1; font-weight: 600; }
+.main-nav { border: 0; }
+.main-nav a { font-weight: 700; }
+.main-nav a:hover { color: var(--neon); }
+.main-nav a[aria-current="page"] { color: var(--neon); }
+.main-nav a[aria-current="page"]::after { background: var(--neon); }
+.ticker { background: #0f151c; border-bottom: 0; color: #e7ecef; }
+.ticker a:hover { color: var(--neon); }
+.ticker-label { background: var(--neon); color: #0b0f14; font-weight: 800; }
+.ticker .dot { color: var(--neon); }
+.ticker-track { mask-image: linear-gradient(to left, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
+
+h1, h2, h3 { font-weight: 800; }
+.badge { background: #0b0f14; color: var(--neon); border-radius: 4px; transform: skewX(-8deg); }
+.badge:hover { background: var(--neon); color: #0b0f14; }
+.kicker { color: var(--accent); font-weight: 800; }
+.section-head { border-bottom: 0; padding-bottom: 0; }
+.section-head::after { display: none; }
+.section-head h2 { font-size: 24px; font-weight: 900; display: flex; align-items: center; gap: 10px; }
+.section-head h2::before { content: ""; width: 8px; height: 26px; background: var(--neon); border-radius: 2px; transform: skewX(-12deg); }
+
+/* hero: text over image */
+.hero-main { position: relative; min-height: 460px; background: #0b0f14; color: #fff; }
+.hero-media { position: absolute; inset: 0; aspect-ratio: auto; }
+.hero-main::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,8,11,.95) 8%, rgba(5,8,11,.55) 45%, rgba(5,8,11,.05) 80%); pointer-events: none; }
+.hero-body { position: relative; z-index: 2; margin-top: auto; padding: 32px 34px; }
+.hero-body .meta { color: #b8c2cb; }
+.hero-excerpt { color: #d4dbe1; }
+.hero-title { font-weight: 900; font-size: clamp(26px, 3.2vw, 38px); }
+.hero-title a:hover { color: var(--neon); }
+.hero-main .badge { background: var(--neon); color: #0b0f14; }
+.card-h { border-inline-start: 4px solid var(--neon); }
+.card { border-bottom: 3px solid transparent; }
+.card:hover { border-bottom-color: var(--neon); }
+.card-title { font-weight: 800; }
+.num-list li::before { color: var(--neon); -webkit-text-stroke: 1px #0b7a45; }
+.ad-box { background: #0b0f14; background-image: radial-gradient(circle at 100% 0, rgba(18,209,122,.25), transparent 55%); }
+.ad-box strong { color: var(--neon); }
+.ad-box .btn { background: var(--neon); color: #0b0f14; font-weight: 800; }
+.btn { font-weight: 700; }
+.prose blockquote { border-inline-start-color: var(--neon); background: #effaf4; }
+.prose li::marker { color: var(--accent); }
+.footer-title { color: var(--neon); }
+@media (max-width: 760px) { .hero-main { min-height: 380px; } .hero-body { padding: 22px; } }
