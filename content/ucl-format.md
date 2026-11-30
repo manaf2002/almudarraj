@@ -1,7 +1,7 @@
 ---
 title: "كيف يعمل نظام دوري أبطال أوروبا الجديد؟ شرح مبسّط لمرحلة الدوري"
 slug: champions-league-new-format-explained
-category: champions-league
+category: football
 excerpt: "36 فريقاً في جدول واحد، و8 مباريات لكل فريق، وملحق قبل ثمن النهائي. كل ما تحتاج معرفته عن نظام دوري الأبطال منذ موسم 2024-2025."
 author: القسم الرياضي
 date: 2026-11-29T21:00:00+03:00
