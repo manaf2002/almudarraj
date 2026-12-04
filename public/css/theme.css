@@ -1,6 +1,5 @@
-/* المدرج – Editorial newspaper theme (same layout as مدار) with its own accent */
+/* المدرج – Editorial newspaper theme: paper white, ink black, red accent, Naskh headlines */
 :root {
-  --ticker-bg: #0b2416;
   --bg: #faf9f6;
   --surface: #ffffff;
   --text: #121212;
@@ -8,15 +7,15 @@
   --border: #e4e1da;
   --brand: #121212;
   --brand-ink: #ffffff;
-  --accent: #00813f;
+  --accent: #0f6b3e;
   --accent-ink: #ffffff;
   --header-bg: #ffffff;
   --header-text: #121212;
   --nav-bg: #ffffff;
   --nav-text: #121212;
-  --topbar-bg: #0b2416;
+  --topbar-bg: #121212;
   --topbar-text: #bdbdbd;
-  --footer-bg: #0b2416;
+  --footer-bg: #121212;
   --footer-text: #bdbdbd;
   --font-body: "Noto Sans Arabic", system-ui, sans-serif;
   --font-head: "Noto Naskh Arabic", "Noto Sans Arabic", serif;

@@ -1,24 +1,24 @@
 {
   "name": "المدرج",
-  "tagline": "أخبار الاقتصاد والعالم والصحة والكورة",
-  "description": "المدرج موقع أخبار عربي يغطي الاقتصاد والعالم والصحة وكرة القدم والأخبار المحلية.",
-  "about": "نتابع أبرز ما يحدث في الاقتصاد والعالم والصحة وكرة القدم والشأن المحلي، ونقدّمه بأسلوب صحفي رصين ومختصر.",
-  "audience": "متابعين للأخبار العامة في العالم العربي",
+  "tagline": "كل الأخبار من كل الزوايا",
+  "description": "المدرج موقع إخباري عربي يغطي أخبار الاقتصاد والعالم والصحة وكرة القدم والأخبار المحلية، بشرح بسيط لما وراء الخبر.",
+  "about": "نغطي الأخبار العربية والعالمية في الاقتصاد والسياسة والصحة وكرة القدم والشأن المحلي، ونحرص على الدقة والوضوح.",
+  "audience": "متابعين للأخبار العامة في العالم العربي، من مختلف الأعمار والاهتمامات",
   "lang": "ar",
   "dir": "rtl",
   "locale": "ar-u-nu-latn",
   "timeZone": "Asia/Amman",
   "url": "",
   "theme": "editorial",
-  "mark": "pitch",
+  "mark": "bars",
   "colors": {
     "themeColor": "#ffffff",
-    "markBg": "#12d17a",
-    "markFg": "#0b0f14"
+    "markBg": "#0f6b3e",
+    "markFg": "#ffffff"
   },
   "fonts": "https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap",
   "contactEmail": "editor@example.com",
-  "defaultAuthor": "القسم الرياضي",
+  "defaultAuthor": "فريق التحرير",
   "perPage": 12,
   "googleVerification": "",
   "social": {
@@ -79,5 +79,6 @@
         "#ffe3e3"
       ]
     }
-  ]
+  ],
+  "coverStyle": "orbit"
 }
