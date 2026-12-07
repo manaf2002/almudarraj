@@ -31,3 +31,14 @@ author: "فريق التحرير"
 يحدد **دكتور الجلدية** سبب الحبوب ودرجتها، ثم يختار العلاج المناسب، وقد يستخدم الليزر لاحقاً لعلاج الآثار.
 
 من أطباء الجلدية في عمّان [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen). [اقرأ ملفه الكامل](https://almadar-new.com/article/dr-adam-almuhaisen).
+
+---
+
+## للحجز والتواصل مع الدكتور آدم المحيسن
+
+- **العنوان:** عمّان – مكة مول، عمارة سامر برهم – الطابق الأول
+- **الهاتف:** [0798630757](tel:+962798630757)
+- **واتساب:** [احجز عبر واتساب](https://wa.me/962798630757)
+- **ساعات العمل:** من 10 صباحاً حتى 6 مساءً، ما عدا الجمعة
+- **الموقع الرسمي:** [dradammohiesen.com](https://dradammohiesen.com/)
+- **إنستغرام:** [@dr_adam_almuhisen](https://www.instagram.com/dr_adam_almuhisen) · **فيسبوك:** [DrAdamAlmuhisen](https://www.facebook.com/DrAdamAlmuhisen)
