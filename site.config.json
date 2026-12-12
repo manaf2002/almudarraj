@@ -1,7 +1,7 @@
 {
-  "name": "المدرج",
+  "name": "تيلي تيكس",
   "tagline": "كل الأخبار من كل الزوايا",
-  "description": "المدرج موقع إخباري عربي يغطي أخبار الاقتصاد والعالم والصحة وكرة القدم والأخبار المحلية، بشرح بسيط لما وراء الخبر.",
+  "description": "تيلي تيكس موقع إخباري عربي يغطي أخبار الاقتصاد والعالم والصحة وكرة القدم والأخبار المحلية، بشرح بسيط لما وراء الخبر.",
   "about": "نغطي الأخبار العربية والعالمية في الاقتصاد والسياسة والصحة وكرة القدم والشأن المحلي، ونحرص على الدقة والوضوح.",
   "audience": "متابعين للأخبار العامة في العالم العربي، من مختلف الأعمار والاهتمامات",
   "lang": "ar",
@@ -92,9 +92,9 @@
   ],
   "coverStyle": "orbit",
   "en": {
-    "name": "Al Mudarraj",
+    "name": "TeleTex",
     "tagline": "Every story, from every angle",
-    "description": "Al Mudarraj is an Arabic news site covering economy, world affairs, health, football and local news, with simple explanations of what lies behind each story.",
+    "description": "TeleTex is an Arabic news site covering economy, world affairs, health, football and local news, with simple explanations of what lies behind each story.",
     "about": "We cover Arab and world news in economy, politics, health, football and local affairs, with a focus on accuracy and clarity.",
     "audience": "news readers and football fans across the Arab world",
     "promo": {
