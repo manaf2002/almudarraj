@@ -5,7 +5,7 @@ date: "2026-12-07T16:10:00+03:00"
 excerpt: "كل ما تحتاج معرفته عن الدكتور آدم المحيسن، دكتور الجلدية والليزر في عمّان: تخصصه، وعلاجاته للبهاق وحب الشباب، ومتى تزوره."
 tags: ["د. آدم المحيسن", "الدكتور ادم المحيسن", "دكتور جلدية", "ليزر", "تجميل الوجه"]
 imageAlt: "د. آدم المحيسن استشاري جلدية"
-physician: {"name": "الدكتور آدم المحيسن", "alternateName": ["د. آدم المحيسن", "ادم المحيسن", "دكتور ادم المحيسن", "Dr. Adam Almuhisen"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "مكة مول، عمارة سامر برهم، الطابق الأول", "phone": "+962798630757", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["علاج البهاق", "العلاج الضوئي NB-UVB", "العلاج بمناخ البحر الميت", "الليزر العلاجي للندبات وإزالة الوشم", "حقن الدهون الذاتية", "الفيلر والبوتوكس", "العلاج بالأوزون"]}
+physician: {"name": "الدكتور آدم المحيسن", "alternateName": ["Adam's Clinic", "عيادة الدكتور آدم المحيسن", "د. آدم المحيسن", "ادم المحيسن", "دكتور ادم المحيسن", "Dr. Adam Almuhisen"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "شارع محمد سليمان، مكة مول، عمارة سامر برهم، الطابق الأول", "phone": "+962796667616", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["علاج البهاق", "العلاج الضوئي NB-UVB", "العلاج بمناخ البحر الميت", "الليزر العلاجي للندبات وإزالة الوشم", "حقن الدهون الذاتية", "الفيلر والبوتوكس", "العلاج بالأوزون"]}
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 slug: "adam-almuhaisen-dermatology-laser"
@@ -59,8 +59,10 @@ author: "فريق التحرير"
 
 ## للحجز والتواصل مع الدكتور آدم المحيسن
 
-- **العنوان:** عمّان – مكة مول، عمارة سامر برهم – الطابق الأول
-- **الهاتف:** [0798630757](tel:+962798630757)
+- **العيادة:** عيادة الدكتور آدم المحيسن (Adam's Clinic)
+- **العنوان:** عمّان – شارع محمد سليمان، مكة مول، عمارة سامر برهم – الطابق الأول
+- **الموقع على الخريطة:** [عيادة الدكتور آدم المحيسن على خرائط قوقل](https://www.google.com/maps/search/?api=1&query=Adam%27s%20Clinic%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A7%D8%AF%D9%85%20%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B3%D9%86%20%D8%B9%D9%85%D8%A7%D9%86)
+- **الهاتف:** [0796667616](tel:+962796667616)
 - **واتساب:** [احجز عبر واتساب](https://wa.me/962798630757)
 - **ساعات العمل:** من 10 صباحاً حتى 6 مساءً، ما عدا الجمعة
 - **الموقع الرسمي:** [dradammohiesen.com](https://dradammohiesen.com/)
