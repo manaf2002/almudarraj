@@ -8,10 +8,13 @@ date: "2026-12-12T14:20:00+03:00"
 excerpt: "Gold fell to about $3,740-$3,765 an ounce this week. A simple explanation of the link between US interest rates, the dollar and the gold price."
 tags: ["gold", "gold prices", "US interest rates", "dollar", "investment"]
 author: "Editorial Team"
-image: "/media/gold-prices-dec-2026-en.jpg"
-imageAlt: "Gold prices keep falling"
+image: "/media/gold-jewellery.jpg"
+imageAlt: "Gold jewellery in a shop window"
 ---
 **Gold prices** fell clearly this week: **spot gold** dropped about **1.6%** on Wednesday to around **$3,765** an ounce, and **Comex futures** kept falling on Thursday to about **$3,741**.
+
+
+<figure class="photo"><img src="/media/gold-prices-dec-2026-en.jpg" alt="Global gold prices this week (per ounce, US dollars)" loading="lazy"><figcaption>Global gold prices this week (per ounce, US dollars)</figcaption></figure>
 
 ## Factor one: interest rates
 
