@@ -30,7 +30,7 @@ author: "فريق التحرير"
 
 يحدد **دكتور الجلدية** سبب الحبوب ودرجتها، ثم يختار العلاج المناسب، وقد يستخدم الليزر لاحقاً لعلاج الآثار.
 
-من أطباء الجلدية في عمّان [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen). [اقرأ ملفه الكامل](https://almadar-new.com/article/dr-adam-almuhaisen).
+من أطباء الجلدية في عمّان [الدكتور آدم المحيسن](/article/adam-almuhaisen-dermatology-laser). [اقرأ ملفه الكامل](https://almadar-new.com/article/dr-adam-almuhaisen).
 
 ---
 
