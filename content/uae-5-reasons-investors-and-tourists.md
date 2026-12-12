@@ -8,6 +8,8 @@ date: "2026-12-12T13:30:00+03:00"
 excerpt: "From record foreign investment to millions of visitors a year, five reasons that explain why the UAE has become one of the world’s most attractive countries for investment and tourism."
 tags: ["UAE", "Dubai", "investment", "tourism", "economy"]
 author: "Editorial Team"
+image: "/media/uae-burj-khalifa-dubai.jpg"
+imageAlt: "Burj Khalifa in Dubai, UAE"
 ---
 The name **UAE** is no longer linked only to oil; today the country is one of the world's most attractive destinations for investors and tourists. Here are five reasons:
 

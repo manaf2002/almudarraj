@@ -8,6 +8,8 @@ date: "2026-12-12T13:50:00+03:00"
 excerpt: "Nvidia stock fell to $125.57, a step away from its 52-week low of $124.50, after the disclosure of investigations and a grand jury subpoena."
 tags: ["Nvidia", "stocks", "artificial intelligence", "Jensen Huang"]
 author: "Editorial Team"
+image: "/images/news/nvidia-hq.jpg"
+imageAlt: "Nvidia headquarters"
 ---
 **Nvidia** stock had a tough week, sliding from **$138.81** on 4 December to **$125.57** at the 10 December close, a loss of almost **9%**, including **5.46%** in a single session.
 
