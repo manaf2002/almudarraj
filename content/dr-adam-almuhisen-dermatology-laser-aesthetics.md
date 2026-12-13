@@ -8,7 +8,6 @@ date: "2026-12-07T16:10:00+03:00"
 excerpt: "Dr. Adam Almuhisen is a dermatologist in Amman combining treatment of skin diseases with dermatologic surgery, laser and facial aesthetics. Qualifications, treatments and contact details."
 tags: ["Dr. Adam Almuhisen", "Adam Almuhaisen", "dermatologist", "laser", "facial aesthetics"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist in Amman"

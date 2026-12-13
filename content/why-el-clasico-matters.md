@@ -8,7 +8,6 @@ date: "2026-11-30T08:30:00+03:00"
 excerpt: "When Barcelona meet Real Madrid, the football world almost stops. More than a century of rivalry, cultural meaning and star power explained."
 tags: ["El Clásico", "Barcelona", "Real Madrid", "LaLiga"]
 author: "Editorial Team"
-featured: true
 ---
 When **Barcelona** and **Real Madrid** meet, the football world almost comes to a halt. El Clásico is not just a LaLiga match but a global event watched by hundreds of millions on every continent, including a huge Arab audience split between the two sides.
 

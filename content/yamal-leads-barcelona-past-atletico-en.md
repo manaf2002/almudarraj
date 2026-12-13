@@ -8,7 +8,6 @@ date: "2026-12-04T18:10:00+03:00"
 excerpt: "Lamine Yamal won the penalty and scored a stunning goal as Barcelona beat Atlético Madrid 2-1 at Camp Nou, before going off injured."
 tags: ["Lamine Yamal", "Barcelona", "Atlético Madrid", "Camp Nou"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/barcelona-atletico-2-1.jpg"
 imagePos: "center 62%"
 imageAlt: "Lamine Yamal celebrates with Barcelona"

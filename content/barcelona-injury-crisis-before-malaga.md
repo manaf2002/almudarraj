@@ -8,7 +8,6 @@ date: "2026-12-12T15:05:00+03:00"
 excerpt: "At least six players are out for Barcelona before tonight’s trip to Málaga. We analyse the absences, the likely approach and the chances of a tenth straight win."
 tags: ["Barcelona", "Málaga", "Barcelona injuries", "Hansi Flick", "Raphinha", "LaLiga"]
 author: "Editorial Team"
-featured: true
 image: "/media/barcelona-malaga-matchday.jpg"
 imagePos: "center 40%"
 imageAlt: "Barcelona vs Málaga matchday graphic, LaLiga round 16"
