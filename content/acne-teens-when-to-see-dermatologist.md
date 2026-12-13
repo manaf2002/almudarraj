@@ -9,6 +9,7 @@ imagePos: "center 22%"
 slug: "acne-teens-when-to-see-dermatologist"
 category: "health"
 author: "فريق التحرير"
+quiet: true
 ---
 **حب الشباب** من أكثر المشكلات الجلدية شيوعاً بين المراهقين والشباب، ويزداد أحياناً عند الرياضيين بسبب **العرق والاحتكاك** بالخوذات والقمصان الضيقة.
 

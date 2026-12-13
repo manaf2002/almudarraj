@@ -9,6 +9,7 @@ image: "/images/news/dr-adam-almuhaisen.jpg"
 imagePos: "center 12%"
 author: "فريق التحرير"
 slug: "jordan-health-magazine-dr-adam-almuhaisen"
+quiet: true
 ---
 احتفت **مجلة صحة الأردن** بالدكتور **آدم المحيسن** في عددها **الرابع والستين** (حزيران – آب 2026)، حيث تصدّر الغلاف بصفته استشارياً للأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه.
 

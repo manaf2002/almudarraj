@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Acne in Teens and Young Adults: When Should You See a Dermatologist?"
+quiet: true
 ---
 **Acne** is one of the most common skin problems among teenagers and young adults, and it is sometimes worse in athletes because of **sweat and friction** from helmets and tight shirts.
 

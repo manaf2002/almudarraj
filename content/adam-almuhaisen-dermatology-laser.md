@@ -10,6 +10,7 @@ imagePos: "center 22%"
 slug: "adam-almuhaisen-dermatology-laser"
 category: "health"
 author: "فريق التحرير"
+quiet: true
 ---
 **د. آدم المحيسن** **دكتور جلدية** في عمّان، يجمع بين علاج الأمراض الجلدية وجراحة الجلد والليزر وتجميل الوجه.
 

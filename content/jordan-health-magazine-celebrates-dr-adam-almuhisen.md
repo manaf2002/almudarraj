@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen.jpg"
 imagePos: "center 12%"
 imageAlt: "Dr. Adam Almuhisen on the cover of Jordan Health Magazine"
+quiet: true
 ---
 **Jordan Health Magazine** celebrated **Dr. Adam Almuhisen** in its **64th issue** (June to August 2026), putting him on the cover as a consultant in dermatology and venereology, dermatologic surgery, laser and facial aesthetics.
 

@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist"
+quiet: true
 ---
 **Dr. Adam Almuhisen** is a consultant in dermatology and venereology, dermatologic surgery, laser and facial aesthetics, and offers a wide range of skin treatments, led by **vitiligo** and **acne** care.
 
